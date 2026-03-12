@@ -1,0 +1,15 @@
+[
+   {
+  "id": 1,
+  "title": "Alan walker - faded",
+  "url": "sounds/faded.m4a",
+  "lrcFile": "lyrics/faded.lrc"
+     },
+
+    {
+  "id": 2,
+  "title": "Cartoon - On & On",
+  "url": "sounds/on_on.m4a",
+  "lrcFile": "lyrics/on_on.lrc"
+     }
+]

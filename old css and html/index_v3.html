@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCS Typing Flow - Visualizer Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_v3.css">
+</head>
+<body>
+
+   <div class="aurora-bg">
+       <div class="aurora-blob one"></div>
+       <div class="aurora-blob two"></div>
+       <div class="aurora-blob three"></div>
+   </div>
+
+   <div class="app-container">
+     
+     <div id="start-screen" class="screen glass-panel">
+          <div class="logo-area">
+              <div class="equalizer-icon">
+                  <span></span><span></span><span></span><span></span>
+              </div>
+              <h1>NCS <span class="highlight">Flow</span></h1>
+              <p class="subtitle">Rhythm & Typos</p>
+          </div>
+          
+          <div class="stats-row">
+              <div class="stat-pill">
+                  <span class="label">BEST</span>
+                  <span id="high-score" class="value">0 WPM</span>
+              </div>
+          </div>
+
+          <button id="start-btn" class="glow-btn">
+              <span class="play-icon">▶</span> PLAY NOW
+          </button>
+      </div>
+
+       <div id="test-screen" class="screen hidden">
+          
+          <div class="hud-top">
+              <div class="song-info glass-pill">
+                  <span class="icon">🎵</span>
+                  <span id="status-text">Select a track...</span>
+              </div>
+              <div class="timer-display glass-pill">
+                  <span id="timer">0s</span>
+              </div>
+          </div>
+
+          <div class="visualizer-core">
+             <svg class="progress-ring" width="500" height="500">
+                <circle class="progress-ring__circle-bg" stroke="rgba(255,255,255,0.1)" stroke-width="4" fill="transparent" r="240" cx="250" cy="250"/>
+                <circle id="progress-ring-circle" class="progress-ring__circle" stroke="var(--primary)" stroke-width="6" fill="transparent" r="240" cx="250" cy="250"/>
+             </svg>
+
+             <div class="typing-center glass-circle">
+                 
+                 <div class="combo-relief">
+                     <span id="combo-counter"></span>
+                 </div>
+
+                 <div class="text-layer">
+                     <div id="next-line-preview"></div>
+                     <div id="target-text"></div>
+                     <textarea 
+                         id="typing-input"
+                         class="typing-input" 
+                         placeholder="Type..."
+                         autocomplete="off" 
+                         spellcheck="false"
+                     ></textarea>
+                 </div>
+             </div>
+          </div>
+        
+         <div class="hud-bottom">
+            <div class="speed-control glass-pill">
+                <span class="speed-label">SPEED</span>
+                <input type="range" id="speed-slider" min="0.5" max="1.0" step="0.1" value="1.0">
+                <span id="speed-value">1.0x</span>
+            </div>
+
+            <button id="quick-restart-btn" class="icon-btn glass-pill" title="Restart">
+                ↻
+            </button>
+         </div>
+        
+         <div id="result" class="result-modal glass-panel hidden"></div>
+         <button id="restart-btn" class="hidden glow-btn secondary result-btn">Next Song ➔</button>
+       </div>
+   </div>
+
+   <audio id="bg-music" playsinline></audio>
+   <audio id="error-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-click-error-1110.mp3"></audio> 
+   
+   <script src="scrpit_v6.js"></script>
+</body>
+</html>

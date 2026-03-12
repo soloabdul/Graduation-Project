@@ -1,0 +1,12 @@
+script_v2 : here we can step back to here always
+
+script_v3 : here were the musci a wait for the user and stop when user input stop and rebegin when start agine
+
+
+script_v4: here we implement the three file with gemeni and implement the Robbir method the music will slow down and speed depending on the user input speed 
+
+
+script_v5: here we implement that we need, wait mode, and make the json file were we fetch the lyrics from the 
+lyrics directory and conver it to something understandable and make js reach it and deal with it, add our
+spiller where we can change the speed so the user experience reache to another level deffintly so the song should
+wait for the user finish the current line then continue to another lina and wait if the user does not of that line that had played already...

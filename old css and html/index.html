@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCS Typing Flow - Dynamic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <div class="ambient-light"></div>
+
+   <div class="app">
+     
+     <div id="start-screen" class="screen">
+          <div class="logo-area">
+              <h1>NCS <span class="highlight">Flow</span></h1>
+              <p>Type to the beat 🎵</p>
+          </div>
+          
+          <div class="rank-badge">
+              <p id="high-score">Best: 0 WPM</p>
+          </div>
+
+          <button id="start-btn" class="glow-btn">PLAY NOW ►</button>
+      </div>
+
+       <div id="test-screen" class="screen hidden">
+          <div class="speed-control-bar">
+            <span>Slow</span>
+            <input type="range" id="speed-slider" min="0.5" max="1.0" step="0.1" value="1.0">
+            <span>Normal</span>
+            <span id="speed-value" class="speed-badge">1.0x</span>
+         </div>
+
+          <div class="combo-container">
+              <span id="combo-counter" class="hidden">0</span>
+              <span id="combo-label" class="hidden">COMBO! 🔥</span>
+          </div>
+
+          <div class="top-bar">
+              <div class="song-info">
+                  <span class="music-icon">🎵</span>
+                  <p id="status-text">Loading...</p>
+              </div>
+              <div class="progress-container">
+                  <div id="progress-bar"></div>
+              </div>
+          </div>
+
+        <div class="speed-control-container">
+             <label>🎵 Live Pace: <span id="speed-value">1.0x</span></label>
+             <div class="live-eq-visualizer">
+                 <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+             </div>
+        </div>
+          
+          <div class="stats-grid">
+              <div class="stat-card">
+                  <span class="label">TIME</span>
+                  <span id="timer" class="value">0s</span>
+              </div>
+              
+              <div class="stat-card">
+                  <span class="label">RANK</span>
+                  <span id="rank-display" class="value">Beginner</span>
+              </div>
+
+              <div class="stat-card" style="align-items: flex-end;">
+                  <button id="quick-restart-btn" class="icon-btn" title="Restart Song">↻</button>
+              </div>
+          </div>
+
+     <div class="typing-area">
+         <div id="target-text"></div>
+         <div id="next-line-preview"></div>
+         <textarea 
+             id="typing-input"
+             class="typing-input" 
+             placeholder="Type here..."
+             autocomplete="off" 
+             spellcheck="false"
+         ></textarea>
+     </div>
+        
+         <div id="result" class="result-overlay hidden"></div>
+         
+         <button id="restart-btn" class="hidden glow-btn secondary">Next Song ➔</button>
+       </div>
+   </div>
+
+   <audio id="bg-music" playsinline></audio>
+   <audio id="error-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-click-error-1110.mp3"></audio> 
+   
+   <script src="script_v5.js"></script>
+</body>
+</html>
+
+
+

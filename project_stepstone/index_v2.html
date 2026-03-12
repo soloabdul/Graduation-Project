@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCS Typing Flow - Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_v2.css">
+</head>
+<body>
+
+   <div class="bg-mesh">
+       <div class="blob blob-1"></div>
+       <div class="blob blob-2"></div>
+   </div>
+
+   <div class="app">
+     
+     <div id="start-screen" class="screen">
+          <div class="logo-area">
+              <div class="music-visualizer-icon"> 
+                  <span></span><span></span><span></span><span></span>
+              </div>
+              <h1>NCS <span class="highlight">Flow</span></h1>
+              <p class="subtitle">Rhythm & Typos</p>
+          </div>
+          
+          <div class="stat-badge-container">
+              <div class="badge">
+                  <span class="label">BEST RECORD</span>
+                  <span id="high-score" class="value">0 WPM</span>
+              </div>
+          </div>
+
+          <button id="start-btn" class="glow-btn">
+              <span>PLAY NOW</span>
+              <div class="icon">►</div>
+          </button>
+      </div>
+
+       <div id="test-screen" class="screen hidden">
+          
+          <div class="hud-header">
+              <div class="song-meta">
+                  <div class="disk-icon spinning">💿</div>
+                  <div class="song-details">
+                      <p id="status-text">Select a track...</p>
+                      <div class="progress-track">
+                          <div id="progress-bar"></div>
+                      </div>
+                  </div>
+              </div>
+              
+              <div class="live-stats">
+                  <div class="mini-stat">
+                      <span class="label">TIME</span>
+                      <span id="timer" class="value">0s</span>
+                  </div>
+                  <div class="mini-stat">
+                      <span class="label">RANK</span>
+                      <span id="rank-display" class="value">N/A</span>
+                  </div>
+              </div>
+          </div>
+
+          <div class="typing-stage">
+             <div class="combo-watermark">
+                  <span id="combo-counter" class="hidden">0</span>
+                  <span id="combo-label" class="hidden">COMBO</span>
+             </div>
+
+             <div id="next-line-preview"></div>
+             
+             <div class="text-wrapper">
+                 <div id="target-text"></div>
+                 <textarea 
+                     id="typing-input"
+                     class="typing-input" 
+                     placeholder="Type here..."
+                     autocomplete="off" 
+                     spellcheck="false"
+                 ></textarea>
+             </div>
+          </div>
+        
+         <div class="control-deck">
+            <div class="speed-control">
+                <span class="icon">🐢</span>
+                <input type="range" id="speed-slider" min="0.5" max="1.0" step="0.1" value="1.0">
+                <span class="icon">🐇</span>
+                <div class="speed-readout" id="speed-value">1.0x</div>
+            </div>
+
+            <button id="quick-restart-btn" class="icon-btn" title="Restart Song">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"></path><path d="M1 20v-6h6"></path><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+            </button>
+         </div>
+        
+         <div id="result" class="result-overlay hidden"></div>
+         <button id="restart-btn" class="hidden glow-btn secondary" style="width: 100%; margin-top: 20px;">Next Song ➔</button>
+       </div>
+   </div>
+
+   <audio id="bg-music" playsinline></audio>
+   <audio id="error-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-click-error-1110.mp3"></audio> 
+   
+   <script src="script_v5.js"></script>
+</body>
+</html>

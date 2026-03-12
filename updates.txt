@@ -1,0 +1,30 @@
+1) problem about the song is cut the user input
+2) problem about the reload the page where I type 
+3) there is a problem with timer is does not stope when I realod it is continue
+4) timer must fo through a new process the 200s does not give any sense we must find a good mancihesm
+
+
+
+
+----------------------2/6/2025
+1)need to make the lines shoter - so the prize system imporove and attracitve the user // we can not cause the sync
+
+2) we need to fix that ending problem, such that when the user reach the ending of the line there is should not
+be like to make a space - there is should move to the next line immedialty 
+//already fixed
+
+3) inchance the user interface to be most cool 
+
+--------------------------------2/12/2026
+1)the user must click on the textarea to begin typing and the charecter move toward -> done
+2)do we can like with keep all the logic as it is and make the line shorter, and still the song stop at the end of the current line, if that will make me shortcut the lrc manualy I prefer to find a way even if the song stop as it stop now, but I need the to look the line shorter than this -> done
+--------------------------------------------------- 2/14/2026
+1)when the game is end the page can not scrool donw to press the button of go to the menu
+2) make sure the lyrics is okey after edit that function that split the sentence greater then 30 char
+3) we must find better place for the compo to make it better
+4)don't forget to 
+------------------------------------------------------------------------------------------------------
+3)enchance ranking logic 
+4)there is a text inside speed button does not appear in the right way the text color is not good
+5)add 3 more songs
+6)we must search about ncs copyright 

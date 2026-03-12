@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LRC to JSON Converter</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #121212; color: white; }
+        textarea { width: 100%; height: 200px; background: #222; color: #00f2ea; border: 1px solid #444; padding: 10px; }
+        button { padding: 15px 30px; background: #00f2ea; border: none; cursor: pointer; font-weight: bold; margin-top: 10px; }
+        pre { background: #000; padding: 15px; border-radius: 8px; overflow-x: auto; color: #4caf50; }
+    </style>
+</head>
+<body>
+    <h2>🎵 LRC to JSON Tool</h2>
+    <input type="text" id="songTitle" placeholder="Song Title (e.g. Alan Walker - Fade)" style="width: 100%; padding: 10px; margin-bottom: 10px;">
+    <input type="text" id="songUrl" placeholder="Audio Path (e.g. sounds/faded.m4a)" style="width: 100%; padding: 10px; margin-bottom: 10px;">
+    <textarea id="lrcInput" placeholder="Paste your LRC text here..."></textarea>
+    <button onclick="convert()">CONVERT TO JSON BLOCK</button>
+    
+    <h3>Result (Copy this):</h3>
+    <pre id="output"></pre>
+
+    <script>
+        function convert() {
+            const title = document.getElementById('songTitle').value;
+            const url = document.getElementById('songUrl').value;
+            const lrc = document.getElementById('lrcInput').value;
+            
+            // تحويل النص إلى سطر واحد مع استبدال الأسطر بـ \n
+            const sanitizedLrc = lrc.replace(/\n/g, "\\n").replace(/"/g, '\\"');
+            
+            const jsonResult = `{
+  "id": ${Math.floor(Math.random() * 1000)},
+  "title": "${title}",
+  "url": "${url}",
+  "lrc": "${sanitizedLrc}"
+},`;
+            document.getElementById('output').textContent = jsonResult;
+        }
+    </script>
+</body>
+</html>
