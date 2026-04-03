@@ -18,6 +18,8 @@ be like to make a space - there is should move to the next line immedialty
 --------------------------------2/12/2026
 1)the user must click on the textarea to begin typing and the charecter move toward -> done
 2)do we can like with keep all the logic as it is and make the line shorter, and still the song stop at the end of the current line, if that will make me shortcut the lrc manualy I prefer to find a way even if the song stop as it stop now, but I need the to look the line shorter than this -> done
+
+
 --------------------------------------------------- 2/14/2026
 1)when the game is end the page can not scrool donw to press the button of go to the menu
 2) make sure the lyrics is okey after edit that function that split the sentence greater then 30 char

@@ -8,8 +8,15 @@
 
     {
   "id": 2,
-  "title": "Cartoon - On & On",
+  "title": "On & On - Cartoon",
   "url": "sounds/on_on.m4a",
   "lrcFile": "lyrics/on_on.lrc"
-     }
+     },
+
+     {
+      "id": 3,
+      "title": "fearless - Lost Sky",
+      "url": "sounds/fearless.mp3",
+      "lrcFile": "lyrics/fearless.lrc"
+   }
 ]
